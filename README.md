@@ -2,7 +2,7 @@
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Hey verna666tcdj!
+Hey verna666tcdj!This is the first roject in github!
 
 Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
 
